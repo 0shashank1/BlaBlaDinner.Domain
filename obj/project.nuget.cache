@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MfaxVO/yUYQ=",
+  "success": true,
+  "projectFilePath": "/home/shashank/mine/projects/BlaBlaDinner/BlaBlaDinner.Domain/BlaBlaDinner.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/shashank/.nuget/packages/erroror/2.1.1/erroror.2.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
