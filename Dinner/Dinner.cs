@@ -26,7 +26,7 @@ public sealed class Dinner : AggregateRoot<DinnerId>
 
     public DateTime EndedDateTime { get; }
 
-    public Status Status { get; } = Status.Upcoming;
+    public Status Status { get; }
 
     public bool IsPublic { get; } = true;
 

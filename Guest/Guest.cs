@@ -35,6 +35,8 @@ public sealed class Guest : AggregateRoot<GuestId>
 
     private readonly List<MenuReviewId> _menuReviewIds = new();
 
+    private readonly List<GuestRatingId> _guestRatingIds = new();
+
 
     public DateTime CreatedDateTime { get; }
 
@@ -50,6 +52,8 @@ public sealed class Guest : AggregateRoot<GuestId>
     public IReadOnlyList<BillId> BillIds => _billIds.AsReadOnly();
 
     public IReadOnlyList<MenuReviewId> MenuReviewIds => _menuReviewIds.AsReadOnly();
+
+    public IReadOnlyList<GuestRatingId> GuestRatingIds => _guestRatingIds.AsReadOnly();
 
 
 }
